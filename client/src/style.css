@@ -686,8 +686,8 @@ textarea { resize: vertical; }
 .footer-links a:hover { color: #f0c779; }
 .footer-note { align-self: start; }
 .footer-bottom { display: flex; justify-content: space-between; gap: 12px; padding-top: 17px; border-top: 1px solid #ffffff24; color: #aebdb5; font-size: 11px; }
-.toast-custom { border: 1px solid var(--border) !important; border-radius: 10px !important; background: white !important; color: var(--text) !important; box-shadow: var(--shadow-hover) !important; font: 500 13px var(--sans) !important; }
-
+.toast-custom { border: 1px solid #e5e7eb !important; border-left: 5px solid #22c55e !important; border-radius: 14px !important; background: white !important; color: #111827 !important; box-shadow: 0 15px 40px rgba(0,0,0,0.18) !important; font: 600 16px var(--sans) !important; padding: 18px 22px !important; min-width: 380px !important; }
+.toast-custom svg { width: 26px !important; height: 26px !important; }
 @media (min-width: 1101px) and (max-width: 1280px) {
   .site-header { grid-template-columns: minmax(180px,1fr) minmax(260px,420px) auto auto; gap: 16px; }
   .navbar-primary { grid-column: 1; grid-row: 1; gap: 0; }
