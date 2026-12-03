@@ -57,7 +57,7 @@ export default function HomePage() {
   return <main>
     <section className="home-hero">
       <div className="home-hero-inner">
-        <div className="hero-copy"><span className="eyebrow">A BOOKSHOP FOR THE CURIOUS</span><h1>Make room<br />for a little <em>wonder.</em></h1><p>Stories to get lost in, voices to remember, and your next favorite waiting on the shelf.</p><div className="hero-actions"><Link className="button button-dark" to="/books">Shop now <ArrowRight size={17} /></Link><Link className="button button-outline" to="/#genres">Browse genres</Link></div><div className="hero-proof"><span><BookHeart size={16} /> Thoughtfully chosen</span><span><Sparkles size={16} /> Loved by readers</span></div></div>
+        <div className="hero-copy"><span className="eyebrow">A BOOKSHOP FOR THE CURIOUS</span><h1>Make room<br />for a little <em>wonder.</em></h1><p>Stories to get lost in, voices to remember, and your next favorite waiting on the shelf.</p><div className="hero-actions"><Link className="button button-dark" to="/books">Shop now <ArrowRight size={17} /></Link><a className="button button-outline" href="#genres">Browse genres</a></div><div className="hero-proof"><span><BookHeart size={16} /> Thoughtfully chosen</span><span><Sparkles size={16} /> Loved by readers</span></div></div>
         <div className="hero-art"><img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=1500&q=88" alt="A welcoming library filled with books" /><div className="hero-art-note"><span>YOUR NEXT CHAPTER</span><strong>Starts right<br />here.</strong><i>Find something wonderful.</i></div></div>
       </div>
     </section>
