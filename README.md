@@ -52,14 +52,29 @@ PageTurner is a modern, responsive full-stack online bookstore that allows users
 ## 📸 Screenshots
 
 
+### Homepage
+![Homepage](docs/screenshots/home.png)
 
-| Homepage | Book Catalogue |
-|---|---|
-| ![Homepage](docs/screenshots/home.png) | ![Catalogue](docs/screenshots/books.png) |
+### Sign Up
+![Sign Up](docs/screenshots/signup.png)
 
-| Book Details | Admin Dashboard |
-|---|---|
-| ![Book Details](docs/screenshots/book-detail.png) | ![Admin Dashboard](docs/screenshots/admin-dashboard.png) |
+### Login
+![Login](docs/screenshots/login.png)
+
+### Book Catalogue
+![Books](docs/screenshots/books.png)
+
+### Book Details
+![Book Details](docs/screenshots/book-detail.png)
+
+### Shopping Cart
+![Cart](docs/screenshots/cart.png)
+
+### Wishlist
+![Wishlist](docs/screenshots/wishlist.png)
+
+### Admin Dashboard
+![Admin](docs/screenshots/admin-dashboard.png)
 
 ## 🔌 API Integration
 
